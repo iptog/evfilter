@@ -1,0 +1,15 @@
+{
+  "name": "evfilter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "iptog",
+  "bin": {
+    "evfilter": "./src/evfilter.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/evfilter.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/evfilter.ts && node --experimental-strip-types --check src/topics.ts && node --experimental-strip-types --check src/csv.ts"
+  }
+}
